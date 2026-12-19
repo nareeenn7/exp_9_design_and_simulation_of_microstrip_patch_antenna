@@ -76,15 +76,15 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 | Parameter | Value |
 |---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
+| Resonant frequency, f_r | 1 GHz |
+| Dielectric constant, ε_r | 4.4 (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
+| Substrate height, h | 1.6 mm |
+| Patch width, W | 91.29 mm |
+| Patch length, L | 71.31 mm |
+| Ground plane dimensions, L_g × W_g | 80.19*100.89 mm |
 | Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
+| Feed line width (50 Ω) | 3.1 mm |
+| Feed point / inset depth | 24 mm |
 
 ---
 
@@ -118,23 +118,21 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ---
 
-## Observations
-
-*(Include your own table / plots relevant to the experiment.)*
-
 
 
 ### Graphs
 
 
 * S11 vs frequency
-*(Include your own graph)*
 
 * VSWR vs frequency
-*(Include your own graph)*
 
+* GAIN
+<img width="463" height="262" alt="image" src="https://github.com/user-attachments/assets/29ea4586-e834-4ae2-8ad9-aeef7ac98a90" />
+
+  
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+<img width="757" height="375" alt="image" src="https://github.com/user-attachments/assets/ef4a1a7e-c228-4f74-ba99-8d4cfedd06b7" />
 
 
 ---
@@ -149,16 +147,16 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+Resonant Frequency = 1 GHz  
 
-Return loss = dB
+Return loss = 9.5dB
 
-VSWR = 
+VSWR =2.01 
 
-Gain = 
+Gain = 5.69
 
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A rectangular microstrip patch antenna was designed and simulated at 1 GHz using Ansys HFSS.
 
